@@ -1,0 +1,132 @@
+/* Register Page */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f4f9;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Register Card */
+.register-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+/* Heading */
+.register-card h1 {
+  text-align: center;
+  font-size: 30px;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.register-card p {
+  text-align: center;
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Register Form */
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.register-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+.register-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* Input Focus */
+.register-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* Register Button */
+.register-submit-btn {
+  width: 100%;
+  padding: 13px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-submit-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* OR Divider */
+.register-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: gray;
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.register-divider::before,
+.register-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #d1d5db;
+}
+
+/* Back to Login Button */
+.back-login-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.back-login-btn:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 20px;
+  }
+
+  .register-card h1 {
+    font-size: 25px;
+  }
+}
