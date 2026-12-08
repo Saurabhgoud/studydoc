@@ -1,0 +1,2052 @@
+CURLY LILY — 10 NEW 15-SECOND FAMILY-COMEDY MASTER PROMPTS
+NO REFERENCE IMAGE REQUIRED — TEXT-ONLY FRESH CHARACTER GENERATION
+Competitor-DNA Cross-Checked + Universal Pipeline Bug-Proof Rules Applied
+=======================================================================
+
+IMPORTANT GENERATION MODE
+-------------------------
+Generate the complete recurring family FROM THE WRITTEN CHARACTER DESCRIPTIONS INSIDE EACH PROMPT.
+Do NOT require, request, depend on, or assume any external reference image.
+Do NOT stop generation because a reference image is missing.
+The text description itself is the character source.
+
+COMPETITOR-DNA CROSS-CHECK — RULES PRESERVED
+---------------------------------------------
+The analyzed family-comedy competitor set works because:
+1. The problem is visible in the FIRST FRAME.
+2. The toddler is the serious little family boss/director.
+3. Dad is the main comic reaction/worker character.
+4. Mom is the warm emotional anchor.
+5. Dialogue is extremely short and call-response based.
+6. A readable reaction pause follows the command.
+7. The physical action is simple and visually obvious.
+8. Dad often thinks he is finished before a SECOND tiny task appears.
+9. The ending is warm, affectionate and readable for 0.5–0.8 sec.
+10. The shot feels like a real smartphone family moment, not a cinematic ad.
+
+IMPROVEMENTS USED IN THIS SET
+-----------------------------
+• EXACT 15-second target.
+• Frame-1 hook.
+• 20–45° three-quarter face visibility for Lily during key lines.
+• Triangle blocking: Lily lower-center, Mom left/midground, Dad right/midground when practical.
+• Story-specific background anchors.
+• Prop ownership and visible placement rules.
+• One handoff at a time.
+• Clear English object words; no ambiguous toddler phrases.
+• Correct speaker/lip-sync lock.
+• Dad's second reaction only 15–25% stronger, never cartoonish.
+• Original copyright-safe BGM from frame 1 with dialogue ducking.
+• Synchronized realistic Foley.
+• No dead time longer than about 0.6–0.8 sec unless it is a readable reaction pause.
+• Final 0.5–0.8 sec reaction hold.
+• No reference image anywhere in the workflow.
+
+10 NEW EPISODES
+---------------
+01. Sofa Seat Boss
+02. Breakfast Tray Boss
+03. Package at the Door
+04. Garden Watering Boss
+05. Picnic Chair Boss
+06. Supermarket Shelf Boss
+07. Dinner Setup Boss
+08. Flowers for Mom
+09. Dad Cleans His Crumbs
+10. Bedtime Book — Dad's Turn
+
+
+======================================================================
+VIDEO 01 — SOFA SEAT BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Dad is stretched comfortably across most of the sofa while Mom stands nearby holding a warm mug with nowhere comfortable to sit. Lily makes Dad move, then makes him give Mom the cushion too.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Cozy modern living room. Fixed anchors: neutral sofa, low coffee table, floor lamp, soft rug, small side table, warm window light. Dad occupies the right/center of sofa; Mom stands left; Lily lower-center foreground.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = one ceramic mug in Mom's hand. P2 = one soft sofa cushion behind/next to Dad. Both remain visually stable. No extra mug or cushion appears.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Dad is visibly sprawled across most of the sofa, relaxed. Mom stands with one warm mug and looks at the tiny remaining seat space. Lily looks Mom → Dad's stretched legs → Mom. Her expression becomes serious.
+SFX: subtle mug handling, sofa fabric, room ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points at the sofa space, keeping a readable 3/4 face.
+LILY: “Move over.”
+Dad points at himself with a small surprised smile.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad sits upright and slides to his side of the sofa. Show the movement continuously; no teleport. Mom sits in the newly opened spot while still safely holding the mug. Lily watches like a supervisor.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad relaxes and thinks he is done. Mom smiles warmly at Lily.
+MOM: “Thank you, sweetheart.”
+Lily notices Dad still has the best cushion.
+
+10.0–12.5s — SECOND TASK
+LILY: “Dad…”
+Dad slowly looks at Lily.
+DAD: “What?”
+Lily points at the cushion.
+LILY: “Mom gets that too.”
+DAD: “The cushion too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad hands the ONE cushion to Mom with a simple visible handoff. Mom places it behind herself, smiles, and gently touches Lily's hair/shoulder.
+Dad gives an affectionate defeated smile.
+DAD: “You got it, boss.”
+Lily gives one tiny proud nod. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 02 — BREAKFAST TRAY BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Mom enters carrying a breakfast tray while Dad scrolls on his phone. Lily makes Dad take the tray, then pull Mom's chair out for her.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Bright breakfast kitchen/dining nook. Fixed anchors: dining table, one chair for Mom, kitchen counter, window, small side surface where Dad can place phone. Mom left, Dad right, Lily foreground.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = one breakfast tray with two stable items secured on it. P2 = Dad's smartphone. P3 = one dining chair. Phone placement must be visibly proven on the side surface.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom walks carefully toward table holding one breakfast tray with both hands. Dad stands beside the table scrolling on phone. Lily looks tray → Dad's free body posture → Mom.
+SFX: tray/cup light rattle, footsteps, room ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points toward Mom's tray.
+LILY: “Take Mom's tray.”
+Dad points to himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad visibly places phone on the side surface: phone touches surface → hand releases → phone remains there. Dad then takes the tray using one clear handoff: Mom holds → Dad grips → both hold briefly → Mom releases. Dad places tray on table and releases it visibly.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Mom smiles and starts toward her chair.
+MOM: “Thank you, sweetheart.”
+Dad smiles as if finished.
+
+10.0–12.5s — SECOND TASK
+Lily points at Mom's chair.
+LILY: “Dad… chair too.”
+Dad looks at chair.
+DAD: “Pull it out too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad gently pulls the chair out. Mom sits naturally. Dad looks at Lily with warm comic surrender.
+DAD: “You got it, boss.”
+Lily gives a tiny satisfied nod; Mom smiles. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 03 — PACKAGE AT THE DOOR
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+A delivery box leaves Mom's hands full at the open front door. Dad is relaxed nearby. Lily assigns Dad the box and then the open door.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Modern home entry/porch. Fixed anchors: front door, neutral wall, slim bench, entry mat, small plant, soft daylight. Mom near open door left, Dad right, Lily lower-center.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE medium cardboard delivery box. P2 = Dad's coffee mug on bench or in his hand. Door must remain the same door and hinge direction throughout.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom stands just inside the open front door holding one medium package with both hands. Dad stands nearby with a coffee mug, relaxed. Lily sees Mom's occupied arms and then Dad.
+SFX: cardboard rustle, light exterior ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points to the package.
+LILY: “Take Mom's box.”
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad visibly places mug on bench and releases it. Then he takes the ONE box using a clean two-person handoff. Mom's hands become free. Box stays rectangular and unchanged.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad holds box proudly and thinks job is done. Mom smiles.
+MOM: “Thank you, sweetheart.”
+Lily glances at the still-open door.
+
+10.0–12.5s — SECOND TASK
+LILY: “Dad…”
+DAD: “What?”
+Lily points to the open door.
+LILY: “Close the door too.”
+Dad glances at box then door.
+DAD: “That too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad shifts the box safely against torso with one arm and gently pushes the door closed with free hand. Door visibly reaches closed state.
+Dad smiles at Lily.
+DAD: “You got it, boss.”
+Lily gives proud tiny nod; Mom laughs softly. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 04 — GARDEN WATERING BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Mom is watering plants while Dad relaxes on the patio. Lily makes Dad take over, then points out the one plant he forgot.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Bright backyard patio/garden. Fixed anchors: patio chair, two clearly separated large potted plants, garden edge, neutral house wall, small outdoor table. No moving crowd or pets.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE medium watering can. Plant A = left large pot. Plant B = right large pot. No hose, no extra watering can.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom carries the watering can and waters Plant A. Dad sits comfortably in patio chair. Lily looks Mom's effort → relaxed Dad. Serious tiny-boss expression.
+SFX: gentle water pour, birds, light patio ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points to watering can.
+LILY: “Help Mom water.”
+Dad points at himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad stands and receives the ONE watering can through a clean handoff. He waters Plant A for a short visible moment. Mom steps back and relaxes.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad stops pouring and smiles like he finished. Mom smiles at Lily.
+MOM: “Good job, sweetheart.”
+Lily slowly turns her eyes to Plant B, which is still dry.
+
+10.0–12.5s — SECOND TASK
+Lily points clearly to Plant B.
+LILY: “That one too.”
+Dad follows her finger.
+DAD: “That one too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad turns and begins watering Plant B. Mom stands beside Lily, amused.
+Dad looks back briefly with loving surrender.
+DAD: “You got it, boss.”
+Lily gives a firm satisfied nod. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 05 — PICNIC CHAIR BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+At a family picnic Dad is comfortably seated while Mom stands holding the picnic basket. Lily makes Dad give Mom the chair, then carry the basket too.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Quiet green park picnic area with no crowd. Fixed anchors: picnic blanket, ONE folding chair, small tree, picnic basket location, soft grass background. Bright natural daylight.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE folding chair. P2 = ONE medium picnic basket in Mom's hands. No extra chairs or baskets.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Dad relaxes in the only folding chair. Mom stands next to picnic blanket holding one basket. Lily looks chair → Mom standing → Dad sitting.
+SFX: birds, soft breeze, basket wicker movement.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points at Mom and then chair.
+LILY: “Mom sits there.”
+Dad touches his chest.
+DAD: “My chair?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad stands naturally from chair. Mom sits safely in the SAME chair while still holding basket. Lily watches seriously.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad stands beside them and smiles like he has complied fully. Mom smiles at Lily.
+MOM: “Thank you, sweetheart.”
+Lily notices basket remains on Mom's lap/hands.
+
+10.0–12.5s — SECOND TASK
+Lily points to basket.
+LILY: “Dad… basket too.”
+Dad looks from Lily to basket.
+DAD: “The basket too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad receives the basket with a simple clean handoff and holds it. Mom now sits comfortably empty-handed.
+DAD: “You got it, boss.”
+Lily gives one tiny proud smile; Mom laughs softly. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 06 — SUPERMARKET SHELF BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Mom reaches for an item on a high grocery shelf while Dad holds the cart and looks distracted. Lily makes Dad get the item, then reminds him to put it in the cart instead of holding it.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Clean quiet supermarket aisle with no crowd crossing. Fixed anchors: shelf left, shopping cart center-right, simple aisle signage shapes without readable brand text, neutral floor, bright even lighting.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE clearly colored cereal box on high shelf. P2 = ONE shopping cart. No other important handheld props.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom reaches upward toward one cereal box slightly above comfortable reach. Dad stands beside cart relaxed, looking elsewhere. Lily sees Mom reaching → Dad → cereal box.
+SFX: quiet store ambience, cart wheel micro-sound.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points at the high box.
+LILY: “Get that for Mom.”
+Dad points at himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad steps to shelf and takes the ONE cereal box. He brings it down and briefly shows it to Mom. Mom smiles and lowers her arm.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad holds the box proudly and thinks he is done.
+MOM: “Thanks, sweetheart.”
+Lily looks from the box in Dad's hand to the cart basket.
+
+10.0–12.5s — SECOND TASK
+Lily points at cart.
+LILY: “Dad… in the cart.”
+Dad looks at box, then cart.
+DAD: “In there too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad places box into cart with visible contact → release. Box remains in cart.
+Dad looks at Lily.
+DAD: “You got it, boss.”
+Lily gives a tiny satisfied nod; Mom smiles. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 07 — DINNER SETUP BOSS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Mom is cooking while Dad casually snacks. Lily recruits Dad to set the table, then sends him back for Mom's water.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Modern home kitchen/dining space. Fixed anchors: stove/counter left, dining table right, two dining chairs, small counter area, warm bright indoor lighting.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = small stable stack of TWO dinner plates. P2 = ONE closed water bottle. Dad begins with one small snack in hand; he must visibly place it down before helping.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom is actively stirring a pot at counter/stove. A small stack of two plates sits nearby waiting. Dad casually eats a small snack beside table. Lily looks busy Mom → unused plates → Dad.
+SFX: soft cooking sizzle, utensil movement, room tone.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points to plates then table.
+LILY: “Set the table.”
+Dad points at himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad visibly places snack down. He picks up the TWO-plate stack and places the plates on dining table one after another, with clean stable hands. Lily watches.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad gives a little satisfied nod like finished. Mom briefly smiles toward Lily while still cooking.
+MOM: “Thank you, sweetheart.”
+Lily notices one closed water bottle on counter near Mom.
+
+10.0–12.5s — SECOND TASK
+Lily points at bottle.
+LILY: “Dad… Mom's water too.”
+Dad turns to bottle.
+DAD: “Water too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad picks up the ONE bottle and places it beside Mom on clear counter space. Mom gives Lily a warm smile.
+DAD: “You got it, boss.”
+Lily gives proud nod. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 08 — FLOWERS FOR MOM
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Dad receives/holds a bouquet and jokingly enjoys it himself. Lily decides the flowers belong to Mom. Dad gives Mom one flower, but Lily makes him hand over the whole bouquet.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Bright home patio/entry area. Fixed anchors: doorway, small table, neutral wall, greenery, warm daylight. Mom left, Dad right with bouquet, Lily lower-center.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE bouquet made of several pink/white flowers tied together. One flower may be visibly separated only during the partial-give gag; the remaining bouquet stays intact and count does not randomly change.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Dad stands holding one pretty bouquet and playfully smells it with a proud smile. Mom stands nearby amused but empty-handed. Lily looks bouquet → Mom → Dad with a serious fairness expression.
+SFX: soft outdoor ambience, paper wrap rustle.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points to Mom then bouquet.
+LILY: “Give Mom the flowers.”
+Dad looks at bouquet.
+DAD: “These?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION / PARTIAL COMPLIANCE
+Dad jokingly separates ONE flower and hands only that single flower to Mom. Mom accepts it and smiles. Dad still holds the remaining bouquet. Lily watches, unimpressed.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad smiles like he cleverly completed the task. Mom looks at Lily, trying not to laugh. Lily slowly looks at the large bouquet still in Dad's hand.
+
+10.0–12.5s — SECOND TASK
+LILY: “Dad…”
+DAD: “What?”
+Lily points to the remaining bouquet.
+LILY: “All of them.”
+Dad reacts with affectionate disbelief.
+DAD: “All of them?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad hands the remaining bouquet to Mom through one clean handoff. Mom now holds all flowers and laughs softly.
+DAD: “You got it, boss.”
+Lily gives one tiny proud nod. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 09 — DAD CLEANS HIS CRUMBS
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Dad snacks on the sofa and leaves a few visible crumbs. Lily catches him, makes him clean the table, then points out the crumbs on the floor too.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Modern living room. Fixed anchors: sofa, coffee table, soft rug, small side table, floor lamp. Mom sits/stands calmly left background; Dad right; Lily foreground.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE small snack bowl/packet. P2 = ONE cleaning cloth. Crumbs are limited to two clear zones: coffee-table edge and one small floor patch. Do not multiply crumbs randomly.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Dad sits eating a snack. A few realistic crumbs are clearly visible on coffee-table edge and a tiny patch on floor near him. Lily looks crumbs → Dad → crumbs with serious disapproval. Mom notices quietly from background.
+SFX: subtle snack crunch, room ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily points at table crumbs.
+LILY: “Clean your mess.”
+Dad looks at crumbs, then himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad visibly places snack down on side table. He picks up ONE cloth and wipes the coffee-table crumbs in one simple motion. Table area becomes clean; no magical jump.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad holds cloth and smiles like finished. Mom gives a tiny amused smile. Lily looks down toward the floor patch.
+
+10.0–12.5s — SECOND TASK
+Lily points at floor.
+LILY: “Dad… down there too.”
+Dad follows her finger.
+DAD: “There too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad crouches and begins one visible wipe of the small floor patch. Mom softly laughs.
+Dad looks up at Lily.
+DAD: “You got it, boss.”
+Lily gives tiny satisfied nod. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.
+
+======================================================================
+VIDEO 10 — BEDTIME BOOK, DAD'S TURN
+======================================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+TEXT-ONLY PERMANENT CHARACTER DESIGN — GENERATE FRESH
+==================================================
+
+DO NOT USE OR REQUEST ANY REFERENCE IMAGE.
+Create the following family directly from this written description.
+
+CURLY LILY — MAIN HERO:
+• approximately 2-year-old toddler girl,
+• very cute round toddler face,
+• fair-to-warm peach natural skin,
+• large attractive LIGHT GREEN eyes with realistic natural catchlights — not neon,
+• short, dense, naturally curly medium-brown hair,
+• soft defined ringlets ending around ear/upper-neck level,
+• hair MUST remain short; never long hair,
+• small pink flower hair clip on her left side,
+• round rosy cheeks,
+• small toddler nose,
+• natural soft pink lips,
+• realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler build,
+• outfit: pink floral ruffle-sleeve toddler dress + clean white sneakers with subtle pink accents,
+• personality: observant, confident, protective, serious "little boss" energy,
+• comedy comes from her serious expression — she must NOT grin constantly,
+• voice: natural approximately 2-year-old girl voice; short, simple, clear English phrases; no adult-like delivery.
+
+MOM:
+• young mother, late 20s to early 30s,
+• fit, healthy, gym-toned feminine build,
+• warm light/peach skin,
+• green-hazel eyes,
+• medium-length voluminous wavy light-brown hair with subtle warm highlights,
+• soft natural makeup,
+• warm affectionate face,
+• outfit: blush/pink floral casual top, light-pink or cream straight trousers, clean white sneakers,
+• personality: loving, calm, amused, emotionally warm,
+• voice: soft natural adult female voice, warm and brief.
+
+DAD:
+• young father, early-to-mid 30s,
+• healthy athletic-fit build with slightly broad shoulders,
+• warm light-to-medium skin,
+• short tousled medium-brown hair,
+• light neatly trimmed stubble,
+• brown-green/hazel eyes,
+• outfit: pastel light-blue fitted polo shirt, light beige chinos, clean white sneakers,
+• personality: loving, playful, expressive, never genuinely angry,
+• voice: warm adult male voice with playful surprise and affectionate resignation.
+
+IDENTITY STABILITY INSIDE THIS VIDEO:
+The character generated at second 0 must remain visually the same through second 15.
+No face drift, no age drift, no eye-color change, no hairstyle change, no body-shape change, no wardrobe morphing.
+
+==================================================
+EPISODE CONCEPT
+==================================================
+Mom is tired while reading Lily a bedtime picture book. Dad is nearby looking at his phone. Lily decides Dad should take over reading, then makes him put his phone away too.
+
+==================================================
+LOCATION / BACKGROUND LOGIC + ANCHOR LOCK
+==================================================
+Cozy child's bedroom / family reading corner. Fixed anchors: small bed or cushioned reading seat, warm bedside lamp, small nightstand, neutral wall, one picture book. Lighting warm but bright enough for clear faces.
+Keep all background anchors fixed in position, scale, texture, lighting, exposure and weather for the entire 15 seconds. Background supports the story and must never compete with faces.
+
+==================================================
+PROP LEDGER / PHYSICS
+==================================================
+P1 = ONE large toddler picture book. P2 = Dad's smartphone. Phone must be visibly placed on nightstand, never disappear.
+Use realistic gravity and contact. No clipping, duplication, disappearance or teleportation. Show BEFORE → ACTION → AFTER for every meaningful prop interaction.
+
+==================================================
+GLOBAL PERFORMANCE / CAMERA / AUDIO LOCK
+==================================================
+
+FORMAT:
+• exactly 15 seconds,
+• vertical 9:16,
+• ultra-realistic photorealistic smartphone family video,
+• one continuous shot whenever technically possible,
+• bright natural family lighting,
+• no cinematic commercial look.
+
+CAMERA DEFAULT:
+• 24–28mm smartphone-equivalent lens,
+• camera height about 0.95–1.15 m,
+• medium-wide framing,
+• subtle natural handheld micro-sway only,
+• no hard cuts, transitions, orbit, dramatic zoom, drone or aggressive rack focus.
+
+FACE VISIBILITY:
+During Lily's key beats — noticing, command, confirmation, second command, final reaction — keep her head roughly 20–45° from camera so BOTH green eyes remain readable whenever possible.
+Never show only the back of her head during a command.
+Dad/Mom spoken reactions should stay approximately 15–45° camera-facing.
+No key expression hidden longer than about 0.4 sec.
+
+LIP-SYNC:
+Only the current speaker moves their mouth meaningfully.
+No overlapping important lines.
+Leave about 0.15–0.30 sec natural space between speaker turns.
+Use the written dialogue EXACTLY; do not paraphrase.
+
+REACTION STYLE:
+Dad first surprise = moderate eyebrow raise / small pause.
+Dad second surprise = only 15–25% stronger.
+NO giant O-mouth, bulging eyes or meme distortion.
+
+MUSIC:
+Use ORIGINAL COPYRIGHT-SAFE warm playful family-comedy instrumental from FRAME 1.
+Dialogue must be louder than music.
+Duck BGM under important spoken lines and return it between lines.
+No copyrighted song, no recognizable TV/radio music.
+
+AUDIO HIERARCHY:
+Dialogue > reaction vocal > synchronized Foley > music > ambience.
+
+ENDING:
+After the final line/action, hold a readable family reaction tableau for about 0.5–0.8 sec.
+No new action during the final hold.
+
+STRICT GLOBAL NEGATIVE:
+NO subtitles.
+NO captions.
+NO text overlays.
+NO narration.
+NO random strangers crossing foreground.
+NO extra limbs or fingers.
+NO face morphing.
+NO hair-length changes.
+NO green-eye changes.
+NO prop teleportation.
+NO wrong-person lip-sync.
+NO abrupt lighting/weather/background change.
+NO angry family conflict.
+NO cartoon acting.
+NO final dialogue cutoff.
+
+==================================================
+SECOND-BY-SECOND STORY + EXACT DIALOGUE
+==================================================
+0.0–2.0s — HOOK
+Mom sits beside Lily reading one picture book but gives a natural tired yawn. Dad sits nearby casually looking at phone. Lily looks tired Mom → Dad's phone → Dad.
+SFX: soft page movement, quiet room ambience.
+
+2.0–4.5s — FIRST COMMAND
+LILY: “Dad.”
+DAD: “Yeah?”
+Lily gently points from the book to Dad.
+LILY: “Your turn.”
+Dad points at himself.
+DAD: “Me?”
+LILY: “Yes.”
+
+4.5–8.0s — ACTION
+Dad moves closer and receives the ONE picture book from Mom using a clean handoff. Mom relaxes back slightly. Dad opens book and begins reading naturally. Lily watches him seriously.
+
+8.0–10.0s — TEMPORARY SUCCESS
+Dad reads while still holding his phone loosely in the other hand. Mom smiles with tired relief. Lily notices the phone.
+
+10.0–12.5s — SECOND TASK
+Lily points at Dad's phone.
+LILY: “Phone away.”
+Dad looks at phone.
+DAD: “Phone too?”
+LILY: “Yes.”
+
+12.5–15.0s — PAYOFF
+Dad visibly places phone on nightstand: contact → release → phone remains there. He holds the book with both hands and continues reading.
+Dad looks briefly at Lily with a loving defeated smile.
+DAD: “You got it, boss.”
+Lily gives tiny satisfied smile while Mom relaxes. Final hold.
+
+==================================================
+EPISODE-SPECIFIC FINAL QC
+==================================================
+Before accepting the generated video, verify:
+[ ] Actual duration is about 15 seconds and not silently compressed.
+[ ] Frame 1 immediately communicates the problem.
+[ ] Lily's important facial expressions are visible and her green eyes remain readable.
+[ ] Lily behaves like a realistic 2-year-old, not an adult in a child's body.
+[ ] Dad's reactions are warm and realistic, not cartoonish.
+[ ] Mom remains the warm emotional anchor.
+[ ] Every important prop has stable identity and location.
+[ ] Any object placed down visibly touches the surface before release.
+[ ] Any handoff shows giver → both briefly grip → receiver owns.
+[ ] Written dialogue is spoken exactly by the correct character.
+[ ] BGM is original, present from frame 1 and ducks under dialogue.
+[ ] Foley is synchronized with visible actions.
+[ ] Background anchors do not move or morph.
+[ ] Final line is complete.
+[ ] Final reaction holds for about 0.5–0.8 sec.
+
+If a critical item fails, regenerate the scene rather than accepting the broken output.

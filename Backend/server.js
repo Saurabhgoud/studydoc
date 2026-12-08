@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 import connectDB from "./config/db.js";
 import dns from "node:dns";
 import router from "./routes/auth-routes.js";
-
+import documentRoutes from "./routes/document-routes.js";
 dotenv.config();
 
 const app = express();
@@ -34,6 +34,16 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api", router);
+app.use("/api/documents", documentRoutes);
+app.use((err, req, res, next) => {
+  console.log("Error:", err.message);
+  console.log("Field:", err.field);
+
+  res.status(400).json({
+    message: err.message,
+    field: err.field,
+  });
+});
 
 // Start Server
 app.listen(PORT, () => {

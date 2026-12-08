@@ -1,7 +1,8 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 
 function Documents() {
   const [file, setFile] = useState(null);
+  const fileInputRef = useRef(null);
 
   const handleFileChange = (e) => {
     setFile(e.target.files[0] || null);
@@ -31,16 +32,43 @@ function Documents() {
       return;
     }
 
-    const formData = new FormData();
+    try {
+      const token = localStorage.getItem("token");
 
-    formData.append("document", file);
+      if (!token) {
+        alert("Please login first");
+        return;
+      }
 
-    const response = await fetch("http://localhost:4000/api/documents", {
-      method: "POST",
-      body: formData,
-    });
+      const formData = new FormData();
 
-    console.log(response);
+      formData.append("document", file);
+
+      const response = await fetch("http://localhost:4000/api/documents", {
+        method: "POST",
+
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+
+        body: formData,
+      });
+
+      const data = await response.json();
+
+      console.log(data);
+
+      if (response.ok) {
+        alert("File uploaded successfully");
+        setFile(null);
+        fileInputRef.current.value = "";
+      } else {
+        alert(data.message);
+      }
+    } catch (error) {
+      console.log(error);
+      alert("Something went wrong");
+    }
   };
 
   return (
@@ -49,9 +77,16 @@ function Documents() {
 
       <p>Upload and manage your study Materials.</p>
 
-      <input type="file" accept=".pdf,.docx,.txt" onChange={handleFileChange} />
+      <input
+        type="file"
+        accept=".pdf,.docx,.txt"
+        onChange={handleFileChange}
+        ref={fileInputRef}
+      />
 
-      <button onClick={handleUpload}>Upload Document</button>
+      <button type="button" onClick={handleUpload}>
+        Upload Document
+      </button>
     </div>
   );
 }

@@ -12,8 +12,9 @@ const storage = multer.diskStorage({
 
 const upload = multer({
   storage: storage,
+
   limits: {
-    filesize: 10 * 1024 * 1024,
+    fileSize: 10 * 1024 * 1024,
   },
 
   fileFilter: (req, file, cb) => {
@@ -22,11 +23,13 @@ const upload = multer({
       "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "text/plain",
     ];
-    if (allowedType.includes(file.minitype)) {
+
+    if (allowedType.includes(file.mimetype)) {
       cb(null, true);
     } else {
-      cb(new Error("only PDF, DOCS and TXT files are alloweed"));
+      cb(new Error("Only PDF, DOCX and TXT files are allowed"));
     }
   },
 });
+
 export default upload;

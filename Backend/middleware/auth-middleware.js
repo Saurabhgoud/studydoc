@@ -12,12 +12,15 @@ const authMiddleware = (req, res, next) => {
   }
 
   try {
-    const decodedTokenInfo = jwt.verify(token, process.env.JWT_SECRET_KEY);
+    const decodedTokenInfo = jwt.verify(token, process.env.JWT_SECRET);
 
     req.userInfo = decodedTokenInfo;
 
+    console.log(req.userInfo);
+
     next();
   } catch (e) {
+    console.log("JWT Error:", e.message);
     return res.status(401).json({
       success: false,
       message: "Invalid or expired token",
