@@ -4,6 +4,7 @@ import Login from "./Pages/login";
 import Dashboard from "./Pages/dashboard";
 import Register from "./Pages/register";
 import ProtectedRoute from "./Component/protectedRoutes";
+import Documents from "./Pages/documents";
 
 function App() {
   return (
@@ -21,7 +22,11 @@ function App() {
             <Dashboard />
           </ProtectedRoute>
         }
-      />
+      >
+        <Route index element={<h2>Hello I am Dashboard</h2>} />
+
+        <Route path="documents" element={<Documents />} />
+      </Route>
     </Routes>
   );
 }

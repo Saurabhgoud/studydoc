@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Sidebar */
+
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #0f172a;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+}
+
+/* Sidebar Logo */
+
+.sidebar-logo {
+  padding: 15px 10px 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #334155;
+}
+
+.sidebar-logo h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+/* Sidebar Menu */
+
+.sidebar-menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Menu Links */
+
+.sidebar-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  color: #cbd5e1;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+/* Menu Icons */
+
+.sidebar-menu li a svg {
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+/* Menu Hover */
+
+.sidebar-menu li a:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* Active Menu */
+
+.sidebar-menu li a.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Menu Text */
+
+.sidebar-menu li a span {
+  white-space: nowrap;
+}
+
+/* Sidebar Bottom */
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #334155;
+}
+
+/* Logout Button */
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 14px;
+  background-color: transparent;
+  color: #f87171;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-btn svg {
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.logout-btn:hover {
+  background-color: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
+
+/* Sidebar Scrollbar */
+
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #475569;
+  border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background-color: transparent;
+}

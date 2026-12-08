@@ -4,22 +4,91 @@
   box-sizing: border-box;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f8fafc;
-}
-
-a {
-  text-decoration: none;
-}
-
-button {
-  cursor: pointer;
-}
-
 :root {
   --primary-color: #2563eb;
   --secondary-color: #64748b;
   --text-color: #111827;
   --background-color: #f8fafc;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Dashboard Main Container */
+
+.dashboard-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Dashboard Right Side Content */
+
+.dashboard-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #f1f5f9;
+}
+
+/* Dashboard Body */
+
+.dashboard-body {
+  flex: 1;
+  padding: 30px;
+}
+
+.dashboard-body h1 {
+  font-size: 30px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.dashboard-body h2 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.dashboard-body p {
+  font-size: 16px;
+  color: var(--secondary-color);
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .dashboard-body {
+    padding: 20px;
+  }
+
+  .dashboard-body h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-body {
+    padding: 15px;
+  }
+
+  .dashboard-body h2 {
+    font-size: 20px;
+  }
 }
