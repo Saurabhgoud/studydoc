@@ -1,9 +1,35 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 
 function Documents() {
   const [file, setFile] = useState(null);
   const fileInputRef = useRef(null);
+  const [documents, setDocuments] = useState([]);
 
+  const getDocuments = async () => {
+    try {
+      const token = localStorage.getItem("token");
+      if (!token) {
+        return;
+      }
+      const response = await fetch("http://localhost:4000/api/documents", {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+
+      const data = await response.json();
+      if (response.ok) {
+        setDocuments(data);
+        console.log(data);
+      }
+    } catch (error) {
+      console.log(error);
+    }
+  };
+  useEffect(() => {
+    getDocuments();
+  }, []);
   const handleFileChange = (e) => {
     setFile(e.target.files[0] || null);
   };

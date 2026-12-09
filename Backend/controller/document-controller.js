@@ -38,20 +38,21 @@ export const uploadDocument = async (req, res) => {
       message: "File upload failed",
     });
   }
+};
+export const getDocuments = async (req, res) => {
+  try {
+    const documents = await Document.find({
+      userId: req.userInfo.id,
+    });
 
-  export const getDocuments = async (req, res) => {
-    try {
-      const documents = await Document.find({
-        userId: req.userInfo.id,
-      });
-      console.log(documents);
+    console.log(documents);
 
-      res.status(200).json(document);
-    } catch (e) {
-      console.log(error);
-      res.status(500).json({
-        message: "failed to get documents",
-      });
-    }
-  };
+    res.status(200).json(documents);
+  } catch (error) {
+    console.log(error);
+
+    res.status(500).json({
+      message: "Failed to get documents",
+    });
+  }
 };
