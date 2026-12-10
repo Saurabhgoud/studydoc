@@ -5,6 +5,7 @@ import Dashboard from "./Pages/dashboard";
 import Register from "./Pages/register";
 import ProtectedRoute from "./Component/protectedRoutes";
 import Documents from "./Pages/documents";
+import DocumentWorkspace from "./Pages/DocumentWorkspace";
 
 function App() {
   return (
@@ -16,16 +17,17 @@ function App() {
       <Route path="/register" element={<Register />} />
 
       <Route
-        path="/dashboard"
         element={
           <ProtectedRoute>
             <Dashboard />
           </ProtectedRoute>
         }
       >
-        <Route index element={<h2>Hello I am Dashboard</h2>} />
+        <Route path="/dashboard" element={<h2>Hello I am Dashboard</h2>} />
 
-        <Route path="documents" element={<Documents />} />
+        <Route path="/dashboard/documents" element={<Documents />} />
+
+        <Route path="/documents/:id" element={<DocumentWorkspace />} />
       </Route>
     </Routes>
   );

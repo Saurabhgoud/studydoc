@@ -1,0 +1,689 @@
+============================================================
+VIDEO 01 — CURLY LILY MAKES DAD TURN THE TV DOWN
+EXACT DURATION: 15 SECONDS
+============================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+PERMANENT CHARACTER DESIGN LOCK
+==================================================
+
+CURLY LILY — MAIN HERO:
+Approximately 2-year-old toddler girl.
+Very cute round toddler face.
+Fair-to-warm peach skin.
+Large striking LIGHT GREEN eyes with natural catchlights.
+Short, dense, naturally curly medium-brown hair.
+Soft defined ringlets ending around ear/upper-neck level.
+Small pink flower hair clip on the left side.
+Rosy round cheeks.
+Small toddler nose.
+Natural pink lips.
+Realistic toddler proportions: slightly larger head, short legs, small hands, soft toddler body.
+Outfit: pink floral ruffle-sleeve dress and white sneakers with subtle pink details.
+Personality: observant, serious, confident tiny-boss energy.
+She should NOT smile constantly.
+Her comedy comes from acting seriously.
+
+MOM:
+Young mother, late 20s to early 30s.
+Fit, healthy, gym-toned feminine body.
+Warm light/peach skin.
+Green-hazel eyes.
+Medium-length wavy light-brown hair with warm highlights.
+Soft natural makeup.
+Pink floral/blush casual top.
+Light-pink trousers.
+Warm, affectionate personality.
+
+DAD:
+Young father, early-to-mid 30s.
+Healthy-fit athletic build, slightly broad shoulders.
+Warm light-to-medium skin.
+Short tousled medium-brown hair.
+Light neatly trimmed stubble.
+Brown-green/hazel eyes.
+Pastel light-blue polo shirt.
+Light beige chinos.
+White sneakers.
+Personality: loving, funny, expressive, never angry.
+
+These identities must remain unchanged in every frame.
+
+NO face drift.
+NO age drift.
+NO eye-color changes.
+NO hairstyle changes.
+NO body-shape changes.
+
+==================================================
+LOCATION / BACKGROUND
+==================================================
+
+Modern cozy family living room.
+
+BACKGROUND ANCHORS:
+B1 = sofa where Mom is sleeping
+B2 = TV directly opposite sofa
+B3 = low TV console
+B4 = side table near Dad
+B5 = warm floor lamp / neutral wall
+B6 = soft rug
+B7 = closed curtains or soft daylight window
+
+Mom is sleeping peacefully on one side of the sofa.
+
+Dad is seated nearby watching TV.
+
+Curly Lily stands between Dad and the sofa / slightly foreground.
+
+Keep the same background, lighting, furniture and camera geography throughout.
+
+==================================================
+STORY
+==================================================
+
+Mom is sleeping peacefully.
+
+Dad is watching TV at obviously too-high volume.
+
+Curly Lily notices Mom getting disturbed.
+
+She becomes serious, tells Dad to lower the TV volume.
+
+Dad lowers it.
+
+Then Lily notices Dad is still holding the remote and makes him mute it completely.
+
+Final payoff:
+Mom remains asleep peacefully.
+Dad accepts Lily’s command with a loving defeated smile.
+
+==================================================
+0.0–2.0s — FIRST-FRAME HOOK
+==================================================
+
+Start with Mom already asleep on the sofa.
+
+Dad is watching TV with the volume clearly too loud.
+
+Do NOT use recognizable copyrighted TV audio.
+Use generic original TV chatter / game-show-style sound.
+
+Mom slightly moves or frowns in sleep because of the loud sound.
+
+Curly Lily immediately looks:
+
+TV
+→ sleeping Mom
+→ Dad.
+
+Curly Lily’s expression changes from neutral to serious concern.
+
+BGM:
+Very light playful family-comedy music begins from frame 1, but stays subtle under the loud-TV gag.
+
+SFX:
+generic TV sound,
+soft room tone,
+small sofa movement.
+
+==================================================
+2.0–4.5s — CURLY LILY STOPS DAD
+==================================================
+
+Keep Lily’s face at approximately 25–40° three-quarter angle so both green eyes are readable.
+
+LILY:
+“Dad.”
+
+Dad looks toward her.
+
+DAD:
+“Yeah?”
+
+Lily raises one finger slightly, looks toward sleeping Mom, then points at the TV.
+
+LILY:
+“Mom’s sleeping.”
+
+Dad glances at Mom, then back at Lily.
+
+Dad gives a soft guilty-surprised expression.
+
+DAD:
+“Oh…”
+
+Lily points down with her hand like “lower it.”
+
+LILY:
+“Turn it down.”
+
+==================================================
+4.5–8.0s — DAD LOWERS THE VOLUME
+==================================================
+
+Dad lifts the remote.
+
+Show remote clearly in Dad’s hand.
+
+Dad presses the volume-down button 2–3 times.
+
+The TV sound visibly/audibly reduces.
+
+Mom’s sleeping face relaxes.
+
+Lily watches Dad like a tiny supervisor.
+
+Dad smiles slightly as if:
+“Okay, fixed.”
+
+SFX:
+soft remote clicks.
+TV volume smoothly lowers.
+
+Do NOT abruptly mute yet.
+
+==================================================
+8.0–10.0s — TEMPORARY SUCCESS
+==================================================
+
+Dad settles back comfortably.
+
+Mom stays asleep.
+
+Lily looks toward Mom.
+
+Then Lily looks back at the TV.
+
+The TV is quieter, but still audible.
+
+Dad thinks the problem is solved.
+
+Mom remains calm but gives one tiny sleep movement.
+
+==================================================
+10.0–12.5s — SECOND-TASK TRAP
+==================================================
+
+Lily looks:
+
+TV
+→ Mom
+→ Dad.
+
+Lily points again.
+
+LILY:
+“Dad…”
+
+Dad looks at her with a suspicious “what now?” expression.
+
+DAD:
+“What?”
+
+Lily points directly at the remote.
+
+LILY:
+“Mute it.”
+
+Dad’s second reaction is slightly stronger but still realistic.
+
+DAD:
+“Mute it too?”
+
+Lily gives one firm serious nod.
+
+LILY:
+“Yes.”
+
+==================================================
+12.5–15.0s — FINAL PAYOFF
+==================================================
+
+Dad presses MUTE.
+
+TV sound stops instantly.
+
+Only soft room ambience remains.
+
+Mom stays peacefully asleep.
+
+Curly Lily looks at Mom, then gives a tiny satisfied boss nod.
+
+Dad looks at Lily with a loving defeated smile.
+
+DAD:
+“You got it, boss.”
+
+Lily gives one tiny proud smile.
+
+Mom remains asleep the entire time.
+
+Hold final tableau for approximately 0.5–0.7 sec.
+
+==================================================
+FACE / EXPRESSION MAP
+==================================================
+
+LILY:
+0–2s: notices noise problem
+2–4.5s: serious protective expression
+4.5–8s: focused supervision
+8–10s: checks result
+10–12.5s: firm second command
+12.5–15s: satisfied tiny-boss nod
+
+DAD:
+0–2s: relaxed watching TV
+2–4.5s: realizes he is disturbing Mom
+4.5–8s: amused compliance
+8–10s: thinks problem is solved
+10–12.5s: slightly bigger second reaction
+12.5–15s: affectionate defeat
+
+MOM:
+entire video:
+sleeping peacefully,
+only tiny natural sleep movements,
+no waking up,
+no exaggerated reactions.
+
+==================================================
+AUDIO / MUSIC
+==================================================
+
+IMPORTANT:
+No copyrighted television audio.
+
+Use generic original TV audio only.
+
+0–2s:
+TV clearly loud.
+Light BGM under scene.
+
+2–4.5s:
+duck BGM slightly for dialogue.
+
+4.5–8s:
+TV volume lowers smoothly.
+
+10–12.5s:
+brief music anticipation under “Mute it.”
+
+12.5s:
+TV becomes silent.
+
+Final:
+soft warm BGM + room tone.
+
+SFX:
+remote clicks,
+sofa fabric,
+soft breathing,
+room ambience.
+
+==================================================
+CAMERA
+==================================================
+
+One continuous smartphone shot.
+
+9:16 vertical.
+24–28mm equivalent.
+Medium-wide.
+
+Composition:
+Mom visible asleep on sofa.
+Dad visible with remote.
+Lily lower-center / foreground.
+
+Do not let TV block anyone’s face.
+
+Keep Lily’s green eyes readable during every command.
+
+Use subtle handheld sway only.
+
+NO cuts.
+NO zooms.
+NO dramatic camera moves.
+
+==================================================
+STRICT NEGATIVE PROMPT
+==================================================
+
+NO copyrighted TV program.
+NO loud commercial music.
+NO Mom waking up and arguing.
+NO Dad getting angry.
+NO cartoon reactions.
+NO subtitles.
+NO narration.
+NO text overlay.
+NO face changes.
+NO green-eye changes.
+NO Lily hair getting longer.
+NO remote disappearing.
+NO TV changing location.
+NO furniture changing.
+NO lighting shift.
+NO wrong lip-sync.
+NO random extra people.
+NO abrupt cut.
+NO final-line cutoff.
+
+
+============================================================
+VIDEO 02 — CURLY LILY MAKES DAD GIVE MOM THE BLANKET
+EXACT DURATION: 15 SECONDS
+============================================================
+
+CREATE ONE EXACTLY 15-SECOND ULTRA-REALISTIC VERTICAL 9:16 SMARTPHONE FAMILY-COMEDY VIDEO.
+
+==================================================
+PERMANENT CHARACTER DESIGN LOCK
+==================================================
+
+CURLY LILY:
+Approximately 2 years old.
+Very cute round toddler face.
+Large light-green eyes.
+Short dense medium-brown ringlet curls.
+Pink flower hair clip.
+Fair/warm peach skin.
+Rosy cheeks.
+Pink floral ruffle dress.
+White/pink sneakers.
+Serious tiny-boss personality.
+
+MOM:
+Late 20s–early 30s.
+Fit, gym-toned body.
+Green-hazel eyes.
+Medium-length wavy light-brown highlighted hair.
+Soft natural makeup.
+Pink/blush casual top.
+Light-pink trousers.
+Warm affectionate personality.
+
+DAD:
+Early-to-mid 30s.
+Healthy-fit athletic build.
+Short tousled brown hair.
+Light stubble.
+Pastel-blue polo.
+Beige chinos.
+White sneakers.
+Loving funny personality.
+
+No identity drift.
+
+==================================================
+LOCATION
+==================================================
+
+Cozy modern living room.
+
+Mom is resting / lightly sleeping on the sofa.
+
+Dad is sitting nearby with a soft blanket partly on his own lap.
+
+Lily is standing in foreground.
+
+BACKGROUND:
+neutral sofa,
+side table,
+lamp,
+TV console in background,
+soft rug,
+warm natural indoor lighting.
+
+==================================================
+STORY
+==================================================
+
+Mom is resting and looks slightly cold.
+
+Dad has the blanket mostly on himself.
+
+Curly Lily notices.
+
+She tells Dad to give Mom the blanket.
+
+Dad gives Mom half.
+
+Lily watches and decides that is still not enough.
+
+She makes Dad give Mom the whole blanket.
+
+Dad ends up without one.
+
+Final joke:
+Dad accepts Lily’s decision.
+
+==================================================
+0.0–2.0s — HOOK
+==================================================
+
+Mom rests peacefully on sofa.
+
+She slightly pulls her arms inward as if she feels cool.
+
+Dad sits nearby comfortably with a soft blanket covering most of his legs.
+
+Lily notices:
+
+Mom
+→ blanket
+→ Dad.
+
+Lily’s serious boss expression appears.
+
+Playful warm BGM starts immediately.
+
+==================================================
+2.0–4.5s — FIRST COMMAND
+==================================================
+
+LILY:
+“Dad.”
+
+DAD:
+“Yeah?”
+
+Lily points at Mom and then at the blanket.
+
+LILY:
+“Give Mom the blanket.”
+
+Dad looks at the blanket, then points toward himself.
+
+DAD:
+“This one?”
+
+Lily nods firmly.
+
+LILY:
+“Yes.”
+
+==================================================
+4.5–8.0s — DAD SHARES THE BLANKET
+==================================================
+
+Dad takes the blanket edge.
+
+He gently spreads HALF of it over Mom.
+
+Show physically correct blanket movement.
+
+Mom stays resting.
+
+She gives a tiny comfortable smile without fully waking.
+
+Lily watches carefully.
+
+Dad keeps half of the blanket over his own legs.
+
+Dad smiles like he solved the problem.
+
+==================================================
+8.0–10.0s — LILY INSPECTS
+==================================================
+
+Lily looks at Mom.
+
+Then Lily looks at the remaining blanket still on Dad.
+
+Her eyebrows tighten slightly.
+
+Dad notices Lily staring.
+
+Dad slowly looks down at his own half of the blanket.
+
+==================================================
+10.0–12.5s — SECOND COMMAND
+==================================================
+
+LILY:
+“Dad…”
+
+Dad already knows something is coming.
+
+DAD:
+“What?”
+
+Lily points at the remaining blanket.
+
+LILY:
+“All of it.”
+
+Dad reacts with affectionate disbelief.
+
+DAD:
+“All of it?”
+
+Lily gives one firm nod.
+
+LILY:
+“Yes.”
+
+==================================================
+12.5–15.0s — PAYOFF
+==================================================
+
+Dad gently removes the rest of the blanket from himself.
+
+He places the full blanket over Mom.
+
+Mom relaxes comfortably.
+
+Lily gives one tiny satisfied smile.
+
+Dad rubs his own arms playfully like he is now cold.
+
+He looks at Lily.
+
+DAD:
+“You got it, boss.”
+
+Lily gives one tiny proud nod.
+
+Hold final tableau.
+
+==================================================
+EXPRESSIONS
+==================================================
+
+LILY:
+serious observation
+→ decision
+→ supervision
+→ dissatisfied inspection
+→ firm second command
+→ satisfied nod.
+
+DAD:
+comfortable
+→ surprised
+→ compliance
+→ thinks problem is solved
+→ realizes Lily wants the whole blanket
+→ loving defeat.
+
+MOM:
+resting
+→ tiny warm comfort reaction
+→ peacefully relaxed.
+
+==================================================
+MUSIC + SFX
+==================================================
+
+Original warm playful family-comedy BGM.
+
+Duck under dialogue.
+
+SFX:
+blanket fabric,
+sofa movement,
+soft room ambience,
+Dad’s tiny playful sigh.
+
+No cartoon cold sound.
+No laugh track.
+
+==================================================
+CAMERA
+==================================================
+
+One continuous medium-wide vertical phone shot.
+
+Mom left/midground on sofa.
+Dad right/midground.
+Lily lower-center foreground.
+
+Keep Mom, blanket, Dad’s reaction and Lily’s face all readable.
+
+No cuts.
+No transitions.
+No zooms.
+
+==================================================
+CONTINUITY
+==================================================
+
+ONE blanket only.
+
+Start:
+most blanket on Dad.
+
+Middle:
+half Mom + half Dad.
+
+End:
+all blanket on Mom.
+
+Never duplicate or teleport blanket.
+
+==================================================
+STRICT NEGATIVE PROMPT
+==================================================
+
+NO extra blanket.
+NO blanket teleportation.
+NO Mom suddenly standing.
+NO Dad angry.
+NO Lily laughing through every command.
+NO face morphing.
+NO hairstyle change.
+NO eye-color change.
+NO cartoon reactions.
+NO subtitles.
+NO narration.
+NO text.
+NO random family members.
+NO furniture changes.
+NO lighting changes.
+NO hard cut.
+NO ending before final hold.

@@ -1,0 +1,410 @@
+/* Main Documents Page */
+
+.Document-page {
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 30px;
+  background: #f8fafc;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.Document-page * {
+  box-sizing: border-box;
+}
+
+/* Page Heading */
+
+.documents-heading {
+  margin-bottom: 28px;
+}
+
+.documents-heading h1 {
+  color: #0f172a;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.documents-heading p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* AI Study Space */
+
+.study-space {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 3px 10px #00000005;
+}
+
+.study-space-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.study-space-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7c3aed;
+  background: #ede9fe;
+  border-radius: 12px;
+  font-size: 30px;
+}
+
+.study-space-heading h2 {
+  color: #1e293b;
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.study-space-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Drag and Drop Area */
+
+.upload-area {
+  border: 2px dashed #c4b5fd;
+  border-radius: 14px;
+  background: #faf9ff;
+  padding: 40px 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.upload-area:hover {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.upload-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  background: #ede9fe;
+  color: #7c3aed;
+  font-size: 35px;
+  border-radius: 50%;
+}
+
+.upload-area h3 {
+  font-size: 18px;
+  color: #1e293b;
+  margin: 10px 0;
+}
+
+.upload-area > span {
+  display: block;
+  margin: 12px 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.upload-area > p {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 18px;
+}
+
+/* Choose File Button */
+
+.choose-file-btn {
+  border: none;
+  background: #7c3aed;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choose-file-btn:hover {
+  background: #6d28d9;
+}
+
+/* Selected File */
+
+.selected-file {
+  background: white;
+  border: 1px solid #ddd6fe;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px auto 0;
+  max-width: 500px;
+}
+
+.selected-file p {
+  color: #334155;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.upload-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background: #15803d;
+}
+
+.upload-btn:disabled,
+.choose-file-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* All Documents Heading */
+
+.library-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 35px 0 20px;
+}
+
+.library-heading h2 {
+  font-size: 22px;
+  color: #1e293b;
+  margin: 0;
+}
+
+.library-heading > span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Documents Grid */
+
+.documents-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
+  gap: 20px;
+}
+
+/* Document Card */
+
+.document-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  min-width: 0;
+  transition: 0.3s;
+}
+
+.document-card:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 5px 20px #00000008;
+  transform: translateY(-3px);
+}
+
+.document-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Document Icon */
+
+.document-icon {
+  width: 60px;
+  height: 65px;
+  min-width: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ede9fe;
+  color: #7c3aed;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.document-icon span {
+  font-size: 26px;
+  margin-bottom: 3px;
+}
+
+/* Document Information */
+
+.document-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.document-info h3 {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.document-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.document-details span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Card Bottom */
+
+.document-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 18px;
+  margin-top: 20px;
+}
+
+/* Summary Button */
+
+.summary-btn {
+  border: none;
+  background: #f5f3ff;
+  color: #7c3aed;
+  border-radius: 7px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.summary-btn:hover {
+  background: #ede9fe;
+}
+
+/* Open Workspace Button */
+
+.workspace-btn {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.workspace-btn:hover {
+  background: #6d28d9;
+}
+
+.summary-btn:disabled,
+.workspace-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+/* Empty Documents */
+
+.empty-documents {
+  grid-column: 1 / -1;
+  background: white;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.empty-documents h3 {
+  font-size: 17px;
+  color: #334155;
+}
+
+.empty-documents p {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .Document-page {
+    padding: 20px;
+  }
+
+  .documents-heading h1 {
+    font-size: 25px;
+  }
+
+  .study-space {
+    padding: 18px;
+  }
+
+  .upload-area {
+    padding: 30px 15px;
+  }
+
+  .documents-list {
+    grid-template-columns: 1fr;
+  }
+
+  .document-card {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Document-page {
+    padding: 12px;
+  }
+
+  .study-space-heading h2 {
+    font-size: 17px;
+  }
+
+  .upload-area h3 {
+    font-size: 15px;
+  }
+
+  .document-bottom {
+    flex-wrap: wrap;
+  }
+
+  .document-bottom button {
+    flex: 1;
+  }
+
+  .library-heading h2 {
+    font-size: 18px;
+  }
+}
