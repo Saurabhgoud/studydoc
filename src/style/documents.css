@@ -1,47 +1,111 @@
-/* Main Documents Page */
+/* =========================================================
+   STUDYDOCS AI — DOCUMENTS PAGE
+   Modern, responsive purple/indigo design
+   Existing class names are preserved.
+   ========================================================= */
 
 .Document-page {
+  --docs-primary: #6d4aff;
+  --docs-primary-dark: #5635df;
+  --docs-primary-soft: #f1edff;
+  --docs-text: #172033;
+  --docs-muted: #718096;
+  --docs-border: #e7eaf2;
+  --docs-surface: #ffffff;
+  --docs-shadow: 0 12px 35px rgba(32, 25, 74, 0.07);
+
   width: 100%;
   min-width: 0;
   min-height: 100vh;
-  padding: 30px;
-  background: #f8fafc;
+  padding: clamp(22px, 3.2vw, 42px);
+  background:
+    radial-gradient(
+      circle at 8% 0%,
+      rgba(124, 92, 255, 0.09),
+      transparent 27rem
+    ),
+    radial-gradient(
+      circle at 100% 18%,
+      rgba(92, 140, 255, 0.07),
+      transparent 25rem
+    ),
+    #f7f8fc;
+  color: var(--docs-text);
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
 }
 
-.Document-page * {
+.Document-page *,
+.Document-page *::before,
+.Document-page *::after {
   box-sizing: border-box;
 }
 
-/* Page Heading */
+/* -------------------- Page Heading -------------------- */
 
 .documents-heading {
-  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 30px;
 }
 
 .documents-heading h1 {
-  color: #0f172a;
-  font-size: 30px;
-  font-weight: 700;
-  margin: 0 0 10px;
-}
-
-.documents-heading p {
-  color: #64748b;
-  font-size: 14px;
-  line-height: 1.7;
+  position: relative;
+  width: fit-content;
+  color: var(--docs-text);
+  font-size: clamp(27px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -1.1px;
+  line-height: 1.2;
   margin: 0;
 }
 
-/* AI Study Space */
+.documents-heading h1::after {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, var(--docs-primary), #9c7bff);
+}
+
+.documents-heading p {
+  max-width: 680px;
+  color: var(--docs-muted);
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* -------------------- AI Study Space -------------------- */
 
 .study-space {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  padding: 25px;
-  box-shadow: 0 3px 10px #00000005;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff 0%, #fcfbff 100%);
+  border: 1px solid #e9e4ff;
+  border-radius: 22px;
+  padding: clamp(20px, 3vw, 30px);
+  box-shadow: var(--docs-shadow);
+}
+
+.study-space::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #6d4aff, #a78bfa, #7c9cff);
 }
 
 .study-space-heading {
@@ -52,206 +116,290 @@
 }
 
 .study-space-icon {
-  width: 48px;
-  height: 48px;
-  min-width: 48px;
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #7c3aed;
-  background: #ede9fe;
-  border-radius: 12px;
-  font-size: 30px;
+  color: #6845ed;
+  background: linear-gradient(145deg, #f0ebff, #e7e1ff);
+  border: 1px solid #e4dcff;
+  border-radius: 16px;
+  font-size: 29px;
+  box-shadow: 0 7px 16px rgba(109, 74, 255, 0.1);
 }
 
 .study-space-heading h2 {
-  color: #1e293b;
+  color: var(--docs-text);
   font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.35px;
   margin: 0 0 6px;
 }
 
 .study-space-heading p {
-  color: #64748b;
+  color: var(--docs-muted);
   font-size: 13px;
+  line-height: 1.6;
   margin: 0;
 }
 
-/* Drag and Drop Area */
+/* -------------------- Drag and Drop Area -------------------- */
 
 .upload-area {
-  border: 2px dashed #c4b5fd;
-  border-radius: 14px;
-  background: #faf9ff;
-  padding: 40px 20px;
+  border: 2px dashed #c9baff;
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(137, 108, 255, 0.08),
+      transparent 60%
+    ),
+    #faf9ff;
+  padding: clamp(30px, 4vw, 46px) 20px;
   text-align: center;
-  transition: 0.3s;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .upload-area:hover {
-  border-color: #7c3aed;
-  background: #f5f3ff;
+  border-color: var(--docs-primary);
+  background: #f7f4ff;
+  box-shadow: 0 10px 25px rgba(109, 74, 255, 0.08);
+  transform: translateY(-2px);
 }
 
 .upload-icon {
-  width: 65px;
-  height: 65px;
+  width: 68px;
+  height: 68px;
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto 18px;
-  background: #ede9fe;
-  color: #7c3aed;
-  font-size: 35px;
-  border-radius: 50%;
+  background: linear-gradient(145deg, #eee9ff, #e2dcff);
+  border: 1px solid #e1d8ff;
+  color: var(--docs-primary);
+  font-size: 34px;
+  border-radius: 21px;
 }
 
 .upload-area h3 {
   font-size: 18px;
-  color: #1e293b;
+  font-weight: 750;
+  color: #25243a;
   margin: 10px 0;
 }
 
 .upload-area > span {
   display: block;
   margin: 12px 0;
-  font-size: 14px;
-  color: #94a3b8;
+  font-size: 13px;
+  color: #9299aa;
 }
 
 .upload-area > p {
   font-size: 12px;
-  color: #64748b;
-  margin-top: 18px;
+  color: #7e8799;
+  line-height: 1.6;
+  margin: 18px 0 0;
 }
 
-/* Choose File Button */
+/* -------------------- Buttons -------------------- */
+
+.choose-file-btn,
+.upload-btn,
+.summary-btn,
+.workspace-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
 
 .choose-file-btn {
-  border: none;
-  background: #7c3aed;
-  color: white;
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: 0.3s;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, #7655ff, #6240e8);
+  color: #ffffff;
+  padding: 12px 23px;
+  border-radius: 10px;
+  font-size: 13px;
+  box-shadow: 0 7px 16px rgba(109, 74, 255, 0.2);
 }
 
 .choose-file-btn:hover {
-  background: #6d28d9;
-}
-
-/* Selected File */
-
-.selected-file {
-  background: white;
-  border: 1px solid #ddd6fe;
-  border-radius: 10px;
-  padding: 15px;
-  margin: 20px auto 0;
-  max-width: 500px;
-}
-
-.selected-file p {
-  color: #334155;
-  font-size: 14px;
-  overflow-wrap: anywhere;
+  background: linear-gradient(135deg, #6845f0, #5432d5);
+  box-shadow: 0 9px 20px rgba(109, 74, 255, 0.26);
+  transform: translateY(-1px);
 }
 
 .upload-btn {
-  background: #16a34a;
-  color: white;
+  background: linear-gradient(135deg, #19a66a, #128653);
+  color: #ffffff;
   border: none;
   padding: 11px 20px;
-  border-radius: 7px;
+  border-radius: 9px;
   font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(22, 163, 74, 0.16);
 }
 
 .upload-btn:hover {
-  background: #15803d;
+  background: linear-gradient(135deg, #15965e, #0e7548);
+  box-shadow: 0 8px 18px rgba(22, 163, 74, 0.22);
+  transform: translateY(-1px);
+}
+
+.choose-file-btn:focus-visible,
+.upload-btn:focus-visible,
+.summary-btn:focus-visible,
+.workspace-btn:focus-visible {
+  outline: 3px solid rgba(109, 74, 255, 0.25);
+  outline-offset: 3px;
+}
+
+/* -------------------- Selected File -------------------- */
+
+.selected-file {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #ffffff;
+  border: 1px solid #e5defe;
+  border-radius: 13px;
+  padding: 15px 17px;
+  margin: 20px auto 0;
+  max-width: 560px;
+  box-shadow: 0 5px 16px rgba(49, 35, 105, 0.05);
+}
+
+.selected-file p {
+  flex: 1;
+  min-width: 0;
+  color: #39445a;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .upload-btn:disabled,
 .choose-file-btn:disabled {
-  opacity: 0.6;
+  opacity: 0.55;
   cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
 }
 
-/* All Documents Heading */
+/* -------------------- All Documents Heading -------------------- */
 
 .library-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  margin: 35px 0 20px;
+  gap: 12px;
+  margin: 38px 0 19px;
 }
 
 .library-heading h2 {
   font-size: 22px;
-  color: #1e293b;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--docs-text);
   margin: 0;
 }
 
 .library-heading > span {
-  font-size: 13px;
-  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 5px 11px;
+  border: 1px solid #e5defe;
+  border-radius: 30px;
+  background: #f1edff;
+  color: #6845ed;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-/* Documents Grid */
+/* -------------------- Documents Grid -------------------- */
 
 .documents-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 19px;
+  align-items: stretch;
 }
 
-/* Document Card */
+/* -------------------- Document Card -------------------- */
 
 .document-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  transition: 0.3s;
+  background: var(--docs-surface);
+  border: 1px solid var(--docs-border);
+  border-radius: 17px;
+  padding: 21px;
+  box-shadow: 0 4px 14px rgba(27, 39, 75, 0.035);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
 }
 
 .document-card:hover {
-  border-color: #c4b5fd;
-  box-shadow: 0 5px 20px #00000008;
-  transform: translateY(-3px);
+  border-color: #d5caff;
+  box-shadow: 0 13px 28px rgba(47, 35, 105, 0.09);
+  transform: translateY(-4px);
 }
 
 .document-top {
   display: flex;
   align-items: center;
   gap: 15px;
+  min-width: 0;
 }
 
 /* Document Icon */
 
 .document-icon {
-  width: 60px;
-  height: 65px;
-  min-width: 60px;
+  width: 58px;
+  height: 64px;
+  min-width: 58px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: #ede9fe;
-  color: #7c3aed;
-  border-radius: 10px;
-  font-size: 11px;
-  font-weight: 700;
+  background: linear-gradient(145deg, #f0ebff, #e7e1ff);
+  border: 1px solid #e4dcff;
+  color: #6845ed;
+  border-radius: 13px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
 }
 
 .document-icon span {
-  font-size: 26px;
-  margin-bottom: 3px;
+  font-size: 25px;
+  line-height: 1;
+  margin-bottom: 5px;
 }
 
 /* Document Information */
@@ -262,10 +410,11 @@
 }
 
 .document-info h3 {
-  color: #1e293b;
+  color: #202940;
   font-size: 15px;
-  font-weight: 600;
-  margin: 0 0 10px;
+  font-weight: 750;
+  line-height: 1.45;
+  margin: 0 0 9px;
   overflow-wrap: anywhere;
 }
 
@@ -273,12 +422,13 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 7px 12px;
 }
 
 .document-details span {
-  font-size: 12px;
-  color: #64748b;
+  font-size: 11px;
+  color: #818b9d;
+  line-height: 1.5;
 }
 
 /* Card Bottom */
@@ -288,123 +438,225 @@
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid #edf0f5;
   padding-top: 18px;
   margin-top: 20px;
 }
 
-/* Summary Button */
-
 .summary-btn {
-  border: none;
-  background: #f5f3ff;
-  color: #7c3aed;
-  border-radius: 7px;
+  border: 1px solid #e4dcff;
+  background: #f5f2ff;
+  color: #6845ed;
+  border-radius: 9px;
   padding: 10px 14px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
+  font-size: 12px;
 }
 
 .summary-btn:hover {
-  background: #ede9fe;
+  background: #ebe5ff;
+  border-color: #d5c8ff;
+  transform: translateY(-1px);
 }
 
-/* Open Workspace Button */
-
 .workspace-btn {
-  background: #7c3aed;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  padding: 11px 16px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: 0.3s;
+  background: linear-gradient(135deg, #7655ff, #6240e8);
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  padding: 10px 15px;
+  font-size: 12px;
+  box-shadow: 0 5px 12px rgba(109, 74, 255, 0.15);
 }
 
 .workspace-btn:hover {
-  background: #6d28d9;
+  background: linear-gradient(135deg, #6845f0, #5432d5);
+  box-shadow: 0 7px 16px rgba(109, 74, 255, 0.22);
+  transform: translateY(-1px);
 }
 
 .summary-btn:disabled,
 .workspace-btn:disabled {
   cursor: not-allowed;
-  opacity: 0.75;
+  opacity: 0.55;
+  box-shadow: none;
+  transform: none;
 }
 
-/* Empty Documents */
+/* -------------------- Empty Documents -------------------- */
 
 .empty-documents {
   grid-column: 1 / -1;
-  background: white;
-  border: 1px dashed #cbd5e1;
-  border-radius: 12px;
-  padding: 40px 20px;
+  background: linear-gradient(145deg, #ffffff, #fbfaff);
+  border: 1px dashed #cfc5f5;
+  border-radius: 17px;
+  padding: 48px 22px;
   text-align: center;
 }
 
 .empty-documents h3 {
   font-size: 17px;
+  font-weight: 750;
   color: #334155;
+  margin: 0 0 8px;
 }
 
 .empty-documents p {
   font-size: 13px;
-  color: #94a3b8;
+  color: #929bad;
+  line-height: 1.7;
+  margin: 0;
 }
 
-/* Mobile Responsive */
+/* -------------------- Tablet Responsive -------------------- */
 
 @media (max-width: 768px) {
   .Document-page {
-    padding: 20px;
+    padding: 22px 18px;
+  }
+
+  .documents-heading {
+    margin-bottom: 23px;
+  }
+
+  .documents-heading h1 {
+    font-size: 27px;
+  }
+
+  .study-space {
+    border-radius: 18px;
+    padding: 21px;
+  }
+
+  .upload-area {
+    padding: 32px 16px;
+  }
+
+  .documents-list {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+    gap: 15px;
+  }
+
+  .document-card {
+    padding: 17px;
+  }
+}
+
+/* -------------------- Mobile Responsive -------------------- */
+
+@media (max-width: 480px) {
+  .Document-page {
+    padding: 17px 12px;
   }
 
   .documents-heading h1 {
     font-size: 25px;
   }
 
+  .documents-heading p {
+    font-size: 13px;
+  }
+
   .study-space {
-    padding: 18px;
+    padding: 17px 14px;
+    border-radius: 16px;
   }
 
-  .upload-area {
-    padding: 30px 15px;
+  .study-space-heading {
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 19px;
   }
 
-  .documents-list {
-    grid-template-columns: 1fr;
-  }
-
-  .document-card {
-    padding: 15px;
-  }
-}
-
-@media (max-width: 480px) {
-  .Document-page {
-    padding: 12px;
+  .study-space-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 13px;
+    font-size: 24px;
   }
 
   .study-space-heading h2 {
     font-size: 17px;
   }
 
+  .study-space-heading p {
+    font-size: 12px;
+  }
+
+  .upload-area {
+    padding: 27px 12px;
+    border-radius: 14px;
+  }
+
+  .upload-icon {
+    width: 57px;
+    height: 57px;
+    border-radius: 17px;
+    font-size: 29px;
+  }
+
   .upload-area h3 {
     font-size: 15px;
   }
 
-  .document-bottom {
-    flex-wrap: wrap;
+  .upload-area > span {
+    font-size: 12px;
   }
 
-  .document-bottom button {
-    flex: 1;
+  .selected-file {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .selected-file .upload-btn {
+    width: 100%;
+  }
+
+  .library-heading {
+    align-items: flex-start;
+    margin: 30px 0 16px;
   }
 
   .library-heading h2 {
-    font-size: 18px;
+    font-size: 19px;
+  }
+
+  .documents-list {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .document-card {
+    padding: 15px;
+    border-radius: 14px;
+  }
+
+  .document-bottom {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .document-bottom button {
+    flex: 1 1 120px;
+    min-width: 0;
+    padding-left: 9px;
+    padding-right: 9px;
+  }
+
+  .empty-documents {
+    padding: 35px 16px;
+  }
+}
+
+/* -------------------- Reduced Motion -------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .Document-page *,
+  .Document-page *::before,
+  .Document-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

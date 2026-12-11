@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import DocumentChat from "../Component/DocumentChat";
+import DocumentSummary from "../Component/DocumentSummary";
 import "../style/global.css";
 
 function DocumentWorkspace() {
@@ -9,6 +10,7 @@ function DocumentWorkspace() {
   const [document, setDocument] = useState(null);
   const [error, setError] = useState("");
   const [questionCount, setQuestionCount] = useState(0);
+  const [activeTab, setActiveTab] = useState("chat");
 
   // Get document details
   useEffect(() => {
@@ -127,9 +129,19 @@ function DocumentWorkspace() {
         {/* Workspace Tabs */}
 
         <div className="workspace-tabs">
-          <button className="active-tab">AI Chat</button>
+          <button
+            className={activeTab === "chat" ? "active-tab" : ""}
+            onClick={() => setActiveTab("chat")}
+          >
+            AI Chat
+          </button>
 
-          <button onClick={handleSummary}>Summary</button>
+          <button
+            className={activeTab === "summary" ? "active-tab" : ""}
+            onClick={() => setActiveTab("summary")}
+          >
+            Summary
+          </button>
 
           <button disabled>Notes</button>
 
@@ -140,11 +152,20 @@ function DocumentWorkspace() {
 
         {/* Document Chat Component */}
 
-        <DocumentChat
+        {/* <DocumentChat
           key={id}
           documentId={id}
           onQuestionCountChange={setQuestionCount}
-        />
+        /> */}
+        {activeTab === "chat" ? (
+          <DocumentChat
+            key={id}
+            documentId={id}
+            onQuestionCountChange={setQuestionCount}
+          />
+        ) : (
+          <DocumentSummary documentId={id} />
+        )}
       </div>
     </div>
   );

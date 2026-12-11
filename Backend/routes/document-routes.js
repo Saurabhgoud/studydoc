@@ -6,8 +6,11 @@ import {
   uploadDocument,
   getDocuments,
   getSingleDocument,
-  generateSummary,
 } from "../controller/document-controller.js";
+import {
+  generateSummary,
+  getSavedSummary,
+} from "../controller/summary-controller.js";
 
 import {
   chatWithDocument,
@@ -30,5 +33,7 @@ documentRoutes.get("/:id", authMiddleware, getSingleDocument);
 documentRoutes.post("/:id/chat", authMiddleware, chatWithDocument);
 
 documentRoutes.post("/:id/summary", authMiddleware, generateSummary);
+documentRoutes.get("/:id/summary", authMiddleware, getSavedSummary);
 documentRoutes.get("/:id/history", authMiddleware, getChatHistory);
+
 export default documentRoutes;
